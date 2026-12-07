@@ -1,0 +1,4 @@
+*.ldb
+*.qeax-journal
+*.qeax-wal
+*.qeax-shm
