@@ -1,0 +1,155 @@
+<map xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="Mapping11.xsd">
+  <elementRules>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="13" value="Folder" />
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Package" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Class" />
+        <myumlProperty name="_stereotype" value="SysML1.4::block" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Property" />
+        <myumlProperty name="_stereotype" value="" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Class" />
+        <myumlProperty name="_stereotype" value="SysML1.4::InterfaceBlock" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Class" />
+        <myumlProperty name="_stereotype" value="SysML1.4::constraintBlock" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Signal" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Port" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Port" />
+        <myumlProperty name="_stereotype" value="SysML1.4::ProxyPort" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="Port" />
+        <myumlProperty name="_stereotype" value="SysML1.4::FullPort" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+    <elementRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="Tracker" />
+        <myumlProperty name="_objectType" value="Package" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </elementRule>
+  </elementRules>
+  <linkRules>
+    <linkRule>
+      <matchingRule>
+        <externalProperty name="_linkField" value="17" />
+        <myumlProperty name="_objectType" value="Dependency" />
+        <myumlProperty name="_stereotype" value="SysML1.4::satisfy" />
+      </matchingRule>
+      <properties />
+    </linkRule>
+    <linkRule>
+      <matchingRule>
+        <externalProperty name="_linkField" value="17" />
+        <myumlProperty name="_objectType" value="Dependency" />
+        <myumlProperty name="_stereotype" value="EAUML::trace" />
+      </matchingRule>
+      <properties />
+    </linkRule>
+  </linkRules>
+  <diagramRules>
+    <diagramRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="ea_Diagram" />
+        <myumlProperty name="_diagramType" value="Logical" />
+        <myumlProperty name="_extendedDiagramType" value="SysML1.4::BlockDefinition" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </diagramRule>
+    <diagramRule>
+      <matchingRule>
+        <externalProperty name="_objectType" value="TrackerItem" />
+        <myumlProperty name="_objectType" value="ea_Diagram" />
+        <myumlProperty name="_diagramType" value="CompositeStructure" />
+        <myumlProperty name="_extendedDiagramType" value="SysML1.4::InternalBlock" />
+      </matchingRule>
+      <properties>
+        <property external="3" myuml="Name" />
+        <property external="80" myuml="Documentation" />
+      </properties>
+    </diagramRule>
+  </diagramRules>
+</map>
